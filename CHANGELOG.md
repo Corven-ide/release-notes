@@ -21,7 +21,7 @@
 - **Corven MCP server.** Use Corven from Claude Code, Cursor and other MCP clients: create workspaces, edit files, build, test and deploy to the workspace devnet. Create an access token in [Settings → MCP & Access Tokens](https://corvanide.space/settings#mcp), then see the [plugin repo](https://github.com/Corven-ide/corven-claude-plugin). [Demo video](https://www.youtube.com/watch?v=m_ApzB7tv4E).
 - **Fiber from MCP.** Start 2–6 Fiber nodes on the devnet (FNN 0.9.0, 0.10.1 or 0.11.0-rc2), open channels, create invoices and pay, including multi-hop routes and UDT (token) payments.
 - **Access tokens** for the MCP server and other tools.
-- **Fiber usage tracking**: channels opened and payments made now count in the public impact stats.
+- **Fiber usage tracking**: channels opened and payments made are now recorded, for event reports.
 
 ## 4 Dec 2026
 
